@@ -1,0 +1,65 @@
+\documentclass{article}
+\usepackage{amsmath, amssymb}
+
+\begin{document}
+
+\section*{Lucas Theorem and Related Results}
+
+\begin{itemize}
+  \item If $p$ is prime, then
+  \[
+  \binom{p^a}{k} \equiv 0 \pmod{p}
+  \]
+
+  \item For non-negative integers $m$ and $n$, and a prime $p$, the following congruence relation holds:
+  \[
+  \binom{m}{n} \equiv \prod_{i=0}^{k} \binom{m_i}{n_i} \pmod{p}
+  \]
+  where $m = m_k p^k + m_{k-1} p^{k-1} + \dots + m_1 p + m_0$ and $n = n_k p^k + n_{k-1} p^{k-1} + \dots + n_1 p + n_0$ are the base $p$ expansions of $m$ and $n$ respectively. This uses the convention that
+  \[
+  \binom{m}{n} = 0 \quad \text{if } m < n.
+  \]
+
+  \item For $n \geq 0$, we have the following identity:
+  \[
+  \sum_{i=0}^{n} \binom{n}{i} \cdot i^k = \sum_{i=0}^{n} \binom{n}{i} \cdot \sum_{j=0}^{k} \binom{k}{j} \cdot i^j = \sum_{i=0}^{n} \binom{n}{i} \cdot \sum_{j=0}^{k} \binom{k}{j} \cdot j!
+  \]
+
+  \item Another form of the identity:
+  \[
+  \sum_{i=0}^{n} \binom{n}{i} \cdot \sum_{j=0}^{k} \binom{k}{j} \cdot 1 \cdot \frac{1}{(i-j)!} = n! \sum_{i=0}^{n} \sum_{j=0}^{k} \binom{k}{j} \cdot 1 \cdot \frac{1}{(n-i)!} \cdot \frac{1}{(i-j)!}
+  \]
+
+  \item We have the expression:
+  \[
+  n! \sum_{i=0}^{n} \sum_{j=0}^{k} \binom{k}{j} \cdot \binom{n-j}{n-i} \cdot \frac{1}{(n-j)!} = n! \sum_{j=0}^{k} \binom{k}{j} \cdot \frac{1}{(n-j)!} \sum_{i=0}^{n} \binom{n-j}{n-i}
+  \]
+
+  \item Stirling numbers of the second kind:
+  \[
+  n! \sum_{j=0}^{k} \binom{k}{j} \cdot \frac{1}{(n-j)!} \quad \text{where } \binom{n}{j} = P(n, j) = \frac{n!}{(n-j)!}
+  \]
+  Using this approach, you can compute the original equation in $O(k^2)$ or even in $O(k \log_2 n)$ using NTT.
+
+  \item Another identity:
+  \[
+  \sum_{i=0}^{n-1} \binom{i}{j} x^i = x^j (1 - x)^{-j-1} \left( 1 - x^n \right) \sum_{i=0}^{j} \binom{n}{i} x^{j-i} (1 - x)^i
+  \]
+
+  \item Let the polynomial of the first column of the $n$-th row be:
+  \[
+  p(n) = \sum_{k=0}^{n} \binom{n}{k} \cdot x(k)
+  \]
+
+  \item If $P(n) = \sum_{k=0}^{n} \binom{n}{k} \cdot Q(k)$, then:
+  \[
+  Q(n) = \sum_{k=0}^{n} (-1)^{n-k} \binom{n}{k} \cdot P(k)
+  \]
+
+  \item If $P(n) = \sum_{k=0}^{n} (-1)^k \binom{n}{k} \cdot Q(k)$, then:
+  \[
+  Q(n) = \sum_{k=0}^{n} (-1)^k \binom{n}{k} \cdot P(k)
+  \]
+\end{itemize}
+
+\end{document}

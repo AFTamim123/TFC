@@ -1,0 +1,391 @@
+\documentclass[landscape,20pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath, amssymb}
+\usepackage[top=0.5in, bottom=0.5in, left=0.5in, right=0.5in]{geometry}
+\usepackage{multicol}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{tocloft}
+
+% Reduce spacing after \section*
+\titlespacing*{\section}{0pt}{0.5ex plus 0.2ex minus 0.1ex}{0.2ex}
+
+\titleformat{\section}[block]
+  {\color{red}\bfseries\fontsize{9pt}{10pt}\selectfont}
+  {\thesection}{1em}{}
+
+% Define colors
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray1}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.985, 0.985, 0.975}
+
+% Define style
+\lstdefinestyle{mystyle}{
+    backgroundcolor=\color{backcolour},   
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{blue},
+    numberstyle=\tiny\color{codegray1},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\footnotesize\lineskip=0pt,  % This fixes the line spacing
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbers=left,                    
+    numbersep=2pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=2,
+    columns=fullflexible
+}
+
+\lstset{style=mystyle}
+% Reduce spacing in listings globally
+
+% Header customization
+\pagestyle{fancy}
+\fancyhf{}  % Clears all header and footer fields
+\fancyhead[L]{\textbf{404 brain not found}}  % Left side header
+\fancyhead[R]{\textbf{\thepage}}  % Right side header
+\renewcommand{\headrulewidth}{0.4pt}
+
+\setlength{\headheight}{20pt}
+\setlength{\headsep}{20pt}
+
+\begin{document}
+\thispagestyle{empty}
+% Title Page
+\begin{center}
+\vspace*{1cm}
+{\Huge \textbf{Team Notebook}}\\[1em]
+{\Large 404 brain not found}\\[0.5em]
+{\small (Comilla University)}\\[1em]
+{\small Shakhawat Hosen Chowdhury Shovo \textbar\ Md Shoriful Islam \textbar\ Nahid Hasan Mony}\\[0.5em]
+{\small 21 June 2025}
+\vspace{1cm}
+\end{center}
+
+% Table of Contents
+\begin{center}
+\Large \textbf{Contents}
+\end{center}
+
+\begin{multicols}{3}[
+\vspace{-2em}
+]
+
+\noindent \textbf{\textcolor{red}{1 Number Theory}} \dotfill \pageref{sec:numtheory} \\
+\hspace*{1em} 1.1 BigMod \dotfill \pageref{sec:1.1} \\
+\hspace*{1em} 1.2 Extended Euclidean \dotfill \pageref{sec:1.2} \\
+\hspace*{1em} 1.3 First/last n digits of a\textasciicircum b \dotfill \pageref{sec:1.3} \\
+\hspace*{1em} 1.4 Modular Inverse \dotfill \pageref{sec:1.4} \\
+\hspace*{1em} 1.5 nCr \dotfill \pageref{sec:1.5} \\
+\hspace*{1em} 1.6 Number of Divisors \dotfill \pageref{sec:1.6} \\
+\hspace*{1em} 1.7 Phi of N \dotfill \pageref{sec:1.7} \\
+\hspace*{1em} 1.8 Phi 1 to N \dotfill \pageref{sec:1.8} \\
+\hspace*{1em} 1.9 Product of divisors \dotfill \pageref{sec:1.9} \\
+\hspace*{1em} 1.10 Sieve \dotfill \pageref{sec:1.10} \\
+\hspace*{1em} 1.11 Smallest K Divisors \dotfill \pageref{sec:1.11} \\
+\hspace*{1em} 1.12 Sum of divisors \dotfill \pageref{sec:1.12} \\
+\hspace*{1em} 1.13 Power tower \dotfill \pageref{sec:1.13} \\
+\hspace*{1em} 1.14 Miller Rabin \dotfill \pageref{sec:1.14} \\
+
+
+\noindent \textbf{\textcolor{red}{2 Data Structures}} \dotfill \pageref{sec:datastruct} \\
+\hspace*{1em} 2.1 DSU \dotfill \pageref{sec:2.1} \\
+\hspace*{1em} 2.2 Euler Tour \dotfill \pageref{sec:2.2} \\
+\hspace*{1em} 2.3 Integer Trie \dotfill \pageref{sec:2.3} \\
+\hspace*{1em} 2.4 String Trie \dotfill \pageref{sec:2.4} \\
+\hspace*{1em} 2.5 Kadane's \dotfill \pageref{sec:2.5} \\
+\hspace*{1em} 2.6 Merge tree \dotfill \pageref{sec:2.6} \\
+\hspace*{1em} 2.7 Monotonic Queue \dotfill \pageref{sec:2.7} \\
+\hspace*{1em} 2.8 Ordered Set \dotfill \pageref{sec:2.8} \\
+\hspace*{1em} 2.9 Segment Tree \dotfill \pageref{sec:2.9} \\
+\hspace*{1em} 2.10 Lazy Segment Tree \dotfill \pageref{sec:2.10} \\
+\hspace*{1em} 2.11 Sparse Table \dotfill \pageref{sec:2.11} \\
+\hspace*{1em} 2.12 Min Diff Subsequence \dotfill \pageref{sec:2.12} \\
+\hspace*{1em} 2.13 Ternary Search \dotfill \pageref{sec:2.13} \\
+
+\noindent \textbf{\textcolor{red}{3 Dynamic Programming}} \dotfill \pageref{sec:dp} \\
+\hspace*{1em} 3.1 Knapsack \dotfill \pageref{sec:3.1} \\
+\hspace*{1em} 3.2 LCS \dotfill \pageref{sec:3.2} \\
+\hspace*{1em} 3.3 LIS \dotfill \pageref{sec:3.3} \\
+\hspace*{1em} 3.4 Longest Common Subarray \dotfill \pageref{sec:3.4} \\
+\hspace*{1em} 3.5 Product Subsequences \dotfill \pageref{sec:3.5} \\
+\hspace*{1em} 3.6 Digit DP optimized \dotfill \pageref{sec:3.6} \\
+\hspace*{1em} 3.7 Digit DP not optimized \dotfill \pageref{sec:3.7} \\
+
+\noindent \textbf{\textcolor{red}{4 Graph Algorithms}} \dotfill \pageref{sec:graph} \\
+\hspace*{1em} 4.1 Bellman-Ford \dotfill \pageref{sec:4.1} \\
+\hspace*{1em} 4.2 Graph Diameter \dotfill \pageref{sec:4.2} \\
+\hspace*{1em} 4.3 Dijkstra's \dotfill \pageref{sec:4.3} \\
+\hspace*{1em} 4.4 Floyd-Warshall \dotfill \pageref{sec:4.4} \\
+\hspace*{1em} 4.5 Kruskal's \dotfill \pageref{sec:4.5} \\
+\hspace*{1em} 4.6 LCA \dotfill \pageref{sec:4.6} \\
+\hspace*{1em} 4.7 Prim's \dotfill \pageref{sec:4.7} \\
+\hspace*{1em} 4.8 Topological Sort \dotfill \pageref{sec:4.8} \\
+\hspace*{1em} 4.9 Warshall's \dotfill \pageref{sec:4.9} \\
+
+\noindent \textbf{\textcolor{red}{5 BIT MANIPULATION}} \dotfill \pageref{sec:bitmanip} \\
+\hspace*{1em} 5.1 All Subset XOR Sum \dotfill \pageref{sec:5.1} \\
+\hspace*{1em} 5.2 Bit Operations \dotfill \pageref{sec:5.2} \\
+\hspace*{1em} 5.3 Lex Smallest Subsequence \dotfill \pageref{sec:5.3} \\
+
+\noindent \textbf{\textcolor{red}{6 Geometry}} \dotfill \pageref{sec:bitmanip} \\
+\hspace*{1em} 6.1 Geometry2D \dotfill \pageref{sec:6.1} \\
+\hspace*{1em} 6.2 Convex Hull \dotfill \pageref{sec:6.2} \\
+
+\noindent \textbf{\textcolor{red}{7 String Algorithms}} \dotfill \pageref{sec:string} \\
+\hspace*{1em} 7.1 KMP \dotfill \pageref{sec:7.1} \\
+\hspace*{1em} 7.2 Manacher's \dotfill \pageref{sec:7.2} \\
+\hspace*{1em} 7.3 Max Balanced Substring \dotfill \pageref{sec:7.3} \\
+\hspace*{1em} 7.4 Palindromic Substrings \dotfill \pageref{sec:7.4} \\
+\hspace*{1em} 7.5 String Divisibility \dotfill \pageref{sec:7.5} \\
+\hspace*{1em} 7.6 String Hashing \dotfill \pageref{sec:7.6} \\
+\hspace*{1em} 7.7 Big Int Multiplication \dotfill \pageref{sec:7.7} \\
+\hspace*{1em} 7.8 Z-Algorithm \dotfill \pageref{sec:7.8} \\
+
+\noindent \textbf{\textcolor{red}{8 Extras}} \dotfill \pageref{sec:stresstest} \\
+\hspace*{1em} 8.1 Main Driver \dotfill \pageref{sec:8.1} \\
+\hspace*{1em} 8.2 Linux Test \dotfill \pageref{sec:8.2} \\
+\hspace*{1em} 8.3 Windows Test \dotfill \pageref{sec:8.3} \\
+\hspace*{1em} 8.4 $\sum$ lcm(A) \dotfill \pageref{sec:8.4} \\
+\hspace*{1em} 8.5 $\sum$ lcm(i,j) \dotfill \pageref{sec:8.5} \\
+\hspace*{1em} 8.6 $\sum$ gcd(i,j) \dotfill \pageref{sec:8.6} \\
+\hspace*{1em} 8.7 $\sum$ gcd(v) \dotfill \pageref{sec:8.7} \\
+\hspace*{1em} 8.8 Python \dotfill \pageref{sec:8.8} \\
+
+% Continue with other sections...
+\end{multicols}
+
+\newpage
+
+% Main Content
+\begin{multicols}{3}
+
+\raggedright \textbf{1 Number Theory}\label{sec:numtheory}\\[0.5em]
+\noindent\rule{\linewidth}{0.4pt}
+
+\section*{\textcolor{red}{1.1 BigMod}}\label{sec:1.1}
+\lstinputlisting[language=c++]{nt/bigmod.cpp}
+
+\section*{\textcolor{red}{1.2 Extended Euclidean Algorithm}}\label{sec:1.2}
+\lstinputlisting[language=c++]{nt/Extended Euclidean Algorithm.cpp}
+
+\section*{\textcolor{red}{1.3 First n digit and last n digit of a\^b}}\label{sec:1.3}
+\lstinputlisting[language=c++]{nt/First n digit and last n digit of a^b.cpp}
+
+\section*{\textcolor{red}{1.4 Modular Inverse}}\label{sec:1.4}
+\lstinputlisting[language=c++]{nt/Modular Inverse.cpp}
+
+\section*{\textcolor{red}{1.5 nCr (Bionomial Co-efficient)}}\label{sec:1.5}
+\lstinputlisting[language=c++]{"nt/nCr (Bionomial Co-efficient).cpp"}
+
+\section*{\textcolor{red}{1.6 Number of Divisor}}\label{sec:1.6}
+\lstinputlisting[language=c++]{nt/numdiv.cpp}
+
+\section*{\textcolor{red}{1.7 Phi of N}}\label{sec:1.7}
+\lstinputlisting[language=c++]{nt/phi_n.cpp}
+
+\section*{\textcolor{red}{1.8 Phi 1 to N}}\label{sec:1.8}
+\lstinputlisting[language=c++]{nt/phi_1n.cpp}
+
+\section*{\textcolor{red}{1.9 Product of divisors}}\label{sec:1.9}
+\lstinputlisting[language=c++]{nt/Product of divisors.cpp}
+
+\section*{\textcolor{red}{1.10 Sieve}}\label{sec:1.10}
+\lstinputlisting[language=c++]{nt/sieve.cpp}
+
+\section*{\textcolor{red}{1.11 Smallest Number Having Exactly K Divisors}}\label{sec:1.11}
+\lstinputlisting[language=c++]{nt/Smallest Number Having Exactly K Divisors.cpp}
+
+\section*{\textcolor{red}{1.12 Sum of divisors 1 to N}}\label{sec:1.12}
+\lstinputlisting[language=c++]{nt/Sum of divisors 1 to N.cpp}
+
+\section*{\textcolor{red}{1.13 Power tower of Three Number}}\label{sec:1.13}
+\lstinputlisting[language=C++]{nt/xykmod.cpp}
+
+\section*{\textcolor{red}{1.14 Miller Rabin}}\label{sec:1.14}
+\lstinputlisting[language=c++]{nt/miler.cpp}
+
+\raggedright \textbf{2 Data Structures}\label{sec:datastruct}\\[0.5em]
+\noindent\rule{\linewidth}{0.4pt}
+
+\section*{\textcolor{red}{2.1 DSU}}\label{sec:2.1}
+\lstinputlisting[language=c++]{ds/dsu.cpp}
+
+\section*{\textcolor{red}{2.2 Euler Tour + Query}}\label{sec:2.2}
+\lstinputlisting[language=c++]{ds/eulertour.cpp}
+
+\section*{\textcolor{red}{2.3 TRIE OF INTEGER}}\label{sec:2.3}
+\lstinputlisting[language=c++]{ds/inttrie.cpp}
+
+\section*{\textcolor{red}{2.4 TRIE ON STRING}}\label{sec:2.4}
+\lstinputlisting[language=c++]{ds/stringtrie.cpp}
+
+\section*{\textcolor{red}{2.5 KADANES ALGO}}\label{sec:2.5}
+\lstinputlisting[language=c++]{ds/kadane.cpp}
+
+\section*{\textcolor{red}{2.6 Merge tree}}\label{sec:2.6}
+\lstinputlisting[language=c++]{ds/mergetree.cpp}
+
+\section*{\textcolor{red}{2.7 Monotonic Queue}}\label{sec:2.7}
+\lstinputlisting[language=c++]{ds/mnq.cpp}
+
+\section*{\textcolor{red}{2.8 Ordered Set}}\label{sec:2.8}
+\lstinputlisting[language=c++]{ds/orderedset.cpp}
+
+\section*{\textcolor{red}{2.9 Segment Tree}}\label{sec:2.9}
+\lstinputlisting[language=c++]{ds/segmenttree.cpp}
+
+\section*{\textcolor{red}{2.10 Segment Tree Lazy}}\label{sec:2.10}
+\lstinputlisting[language=c++]{ds/segmenttreelazy.cpp}
+
+\section*{\textcolor{red}{2.11 Sparse Table}}\label{sec:2.11}
+\lstinputlisting[language=c++]{ds/sparsetable.cpp}
+
+\section*{\textcolor{red}{2.12 We Need to Find an increasing subsequence of b numbers such that their difference is minimized}}\label{sec:2.12}
+\lstinputlisting[language=c++]{ds/specialprob.cpp}
+
+\section*{\textcolor{red}{2.13 Ternary Search}}\label{sec:2.13}
+\lstinputlisting[language=c++]{ds/ternerysearch.cpp}
+
+\raggedright \textbf{3 Dynamic Programming}\label{sec:dp}\\[0.5em]
+\noindent\rule{\linewidth}{0.4pt}
+
+\section*{\textcolor{red}{3.1 Knapsack}}\label{sec:3.1}
+\lstinputlisting[language=c++]{dp/knapsack.cpp}
+
+\section*{\textcolor{red}{3.2 LCS}}\label{sec:3.2}
+\lstinputlisting[language=c++]{dp/lcs.cpp}
+
+\section*{\textcolor{red}{3.3 LIS}}\label{sec:3.3}
+\lstinputlisting[language=c++]{dp/lis.cpp}
+
+\section*{\textcolor{red}{3.4 Longest Common Subarray}}\label{sec:3.4}
+\lstinputlisting[language=c++]{dp/Longest Common Subarray.cpp}
+
+
+\section*{\textcolor{red}{3.5 Number of Subsequences Having Product at least K}}\label{sec:3.5}
+\lstinputlisting[language=c++]{dp/Number of Subsequences Having Product at least K.cpp}
+
+\section*{\textcolor{red}{3.6 DIGIT DP Optimized }}\label{sec:3.6}
+\lstinputlisting[language=c++]{dp/digitdp.cpp}
+
+\section*{\textcolor{red}{3.7 DIGIT DP Not Optimized}}\label{sec:3.7}
+\lstinputlisting[language=c++]{dp/digitdp1.cpp}
+
+\raggedright \textbf{4 Graph Algorithms}\label{sec:graph}\\[0.5em]
+\noindent\rule{\linewidth}{0.4pt}
+
+\section*{\textcolor{red}{4.1 Bellman-Ford Algorithm}}\label{sec:4.1}
+\lstinputlisting[language=c++]{graph/bellmanford.cpp}
+
+\section*{\textcolor{red}{4.2 Diameter of a Graph}}\label{sec:4.2}
+\lstinputlisting[language=c++]{graph/diameter.cpp}
+
+\section*{\textcolor{red}{4.3 Dijkstra's Algorithm}}\label{sec:4.3}
+\lstinputlisting[language=c++]{graph/dijkstra.cpp}
+
+\section*{\textcolor{red}{4.4 Floyd-fulkerson Algorithm}}\label{sec:4.4}
+\lstinputlisting[language=c++]{graph/floydfulkerson.cpp}
+
+\section*{\textcolor{red}{4.5 Kruskal's Algorithm}}\label{sec:4.5}
+\lstinputlisting[language=c++]{graph/kruskal.cpp}
+
+\section*{\textcolor{red}{4.6 Lowest Common Ancestor (LCA)}}\label{sec:4.6}
+\lstinputlisting[language=c++]{graph/lca.cpp}
+
+\section*{\textcolor{red}{4.7 Prim's Algorithm}}\label{sec:4.7}
+\lstinputlisting[language=c++]{graph/prims.cpp}
+
+\section*{\textcolor{red}{4.8 Topological Sorting}}\label{sec:4.8}
+\lstinputlisting[language=c++]{graph/topo.cpp}
+
+\section*{\textcolor{red}{4.9 Warshall's Algorithm}}\label{sec:4.9}
+\lstinputlisting[language=c++]{graph/warshall.cpp}
+
+\raggedright \textbf{5 BIT MANIPULATION}\label{sec:bitmanip}\\[0.5em]
+\noindent\rule{\linewidth}{0.4pt}
+
+\section*{\textcolor{red}{5.1 All Subset XOR Sum}}\label{sec:5.1}
+\lstinputlisting[language=c++]{bt/allsubxorsum.cpp}
+
+\section*{\textcolor{red}{5.2 Set,reset,check}}\label{sec:5.2}
+\lstinputlisting[language=c++]{bt/detais.cpp}
+
+\section*{\textcolor{red}{5.3 Lexicographically Smallest Subsequence with Constraints}}\label{sec:5.3}
+\lstinputlisting[language=c++]{bt/inclexlb.cpp}
+
+\raggedright \textbf{6 Geometry}\label{sec:geometry}\\[0.5em]
+\noindent\rule{\linewidth}{0.4pt}
+
+\section*{\textcolor{red}{6.1 Geometry_2D}}\label{sec:6.1}
+\lstinputlisting[language=c++]{geometry/geometry2d.cpp}
+
+\section*{\textcolor{red}{6.2 Convex Hull}}\label{sec:6.2}
+\lstinputlisting[language=c++]{geometry/convexhull.cpp}
+
+\raggedright \textbf{7 String Algorithms}\label{sec:string}\\[0.5em]
+\noindent\rule{\linewidth}{0.4pt}
+
+\section*{\textcolor{red}{7.1 Knuth-Morris-Pratt (KMP) Algorithm}}\label{sec:7.1}
+\lstinputlisting[language=c++]{string/kmp.cpp}
+
+\section*{\textcolor{red}{7.2 Manacher's Algorithm}}\label{sec:7.2}
+\lstinputlisting[language=c++]{string/manachar.cpp}
+
+\section*{\textcolor{red}{7.3 Maximum Repeating Balanced Substring Range}}\label{sec:7.3}
+\lstinputlisting[language=c++]{string/maxrbsr.cpp}
+
+\section*{\textcolor{red}{7.4 Number of Palindromic Substrings in Range}}\label{sec:7.4}
+\lstinputlisting[language=c++]{string/numpalr.cpp}
+
+\section*{\textcolor{red}{7.5 String Divisibility}}\label{sec:7.5}
+\lstinputlisting[language=c++]{string/strdiv.cpp}
+
+\section*{\textcolor{red}{7.6 String Hashing}}\label{sec:7.6}
+\lstinputlisting[language=c++]{string/stringhash.cpp}
+
+\section*{\textcolor{red}{7.7 Large Number String Multiplication}}\label{sec:7.7}
+\lstinputlisting[language=c++]{string/strmul.cpp}
+
+\section*{\textcolor{red}{7.8 Z-Algorithm (Z-Function)}}\label{sec:7.8}
+\lstinputlisting[language=c++]{string/zalgo.cpp}
+
+\raggedright \textbf{8 Stress Testing}\label{sec:stresstest}\\[0.5em]
+\noindent\rule{\linewidth}{0.4pt}
+
+\section*{\textcolor{red}{8.1 Main Stress Test Driver}}\label{sec:8.1}
+\lstinputlisting[language=c++]{sttest/main.cpp}
+
+\section*{\textcolor{red}{8.2 Stress Test for Linux}}\label{sec:8.2}
+\lstinputlisting[language=c++]{sttest/Stress test for Linux.cpp}
+
+\section*{\textcolor{red}{8.3 Stress Test for Windows}}\label{sec:8.3}
+\lstinputlisting[language=c++]{sttest/Stress Test for Windows.cpp}
+
+\section*{\textcolor{red}{8.4 $\displaystyle \sum_{i=0}^{N-2} \sum_{j=i+1}^{N-1} \mathrm{lcm}(A_i, A_j)$}}\label{sec:8.4}
+\lstinputlisting[language=c++]{lcm.cpp}
+
+\section*{\textcolor{red}{8.5 $\displaystyle \sum_{i=1}^{n} \sum_{j=i+1}^{n} \mathrm{lcm}(i, j)$}}\label{sec:8.5}
+\lstinputlisting[language=c++]{lcm2.cpp}
+
+\section*{\textcolor{red}{8.6 \(\displaystyle \sum_{i=1}^{N-1} \sum_{j=i+1}^{N} \gcd(i, j)\)}}\label{sec:8.6}
+\lstinputlisting[language=c++]{g1.cpp}
+
+\section*{\textcolor{red}{8.7 $\displaystyle \sum_{i=0}^{n-2} \sum_{j=i+1}^{n-1} \gcd(v_i, v_j)$}}\label{sec:8.7}
+\lstinputlisting[language=c++]{g2.cpp}
+
+\section*{\textcolor{red}{8.8 Python}}\label{sec:8.8}
+\lstinputlisting[language=c++]{python.py}
+
+
+
+\end{multicols}
+
+\end{document}

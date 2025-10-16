@@ -1,0 +1,80 @@
+\documentclass{article}
+\usepackage{amsmath, amssymb}
+
+\begin{document}
+
+\section*{Pascal's Triangle and Related Theorems}
+
+\begin{itemize}
+  \item In a row $p$ where $p$ is a prime number, all the terms in that row except the 1s are multiples of $p$.
+  
+  \item \textbf{Parity:} To count odd terms in row $n$, convert $n$ to binary. Let $x$ be the number of 1s in the binary representation. Then the number of odd terms will be $2^x$.
+  
+  \item Every entry in row $2^n - 1$, $n \geq 0$, is odd.
+  
+  \item An integer $n \geq 2$ is prime if and only if all the intermediate binomial coefficients
+  \[
+  \binom{n}{1}, \binom{n}{2}, \ldots, \binom{n}{n-1}
+  \]
+  are divisible by $n$.
+  
+  \item \textbf{Kummer’s Theorem:} For given integers $n \geq m \geq 0$ and a prime number $p$, the largest power of $p$ dividing $\binom{n}{m}$ is equal to the number of carries when $m$ is added to $n - m$ in base $p$. For implementation, take inspiration from Lucas' Theorem.
+  
+  \item Number of different binary sequences of length $n$ such that no two 0s are adjacent is $F_{n+1}$ (Fibonacci number).
+  
+  \item \textbf{Combination with repetition:} Choosing $k$ elements from an $n$-element set, where order doesn’t matter and each element can be chosen more than once:
+  \[
+  \binom{n + k - 1}{k}
+  \]
+  
+  \item Number of ways to divide $n$ persons into $\frac{n}{k}$ equal groups (each of size $k$):
+  \[
+  \frac{n!}{k!^{n/k} \left( \frac{n}{k} \right)!}
+  \quad \text{(valid when $n \geq k$ and $k \mid n$)}
+  \]
+  
+  \item The number of non-negative integer solutions of the equation:
+  \[
+  x_1 + x_2 + \dots + x_k = n
+  \]
+  is
+  \[
+  \binom{n + k - 1}{n}
+  \]
+  
+  \item Number of ways to choose $n$ IDs from $1$ to $b$ such that every ID has distance at least $k$:
+  \[
+  \binom{b - (n - 1)(k - 1)}{n}
+  \]
+  
+  \item
+  \[
+  \sum_{\substack{i=1\\i \text{ odd}}}^{n} \binom{n}{i} a^{n-i} b^i = \frac{1}{2} \left( (a + b)^n - (a - b)^n \right)
+  \]
+  
+  \item
+  \[
+  \sum_{i=0}^{n} \binom{k}{i} \binom{n}{i} = \binom{n + k}{n}
+  \]
+  
+  \item \textbf{Derangement:} A permutation of a set where no element appears in its original position. Let $d(n)$ be the number of derangements of size $n$:
+  \[
+  d(n) = (n - 1)(d(n - 1) + d(n - 2)), \quad d(0) = 1, d(1) = 0
+  \]
+  
+  \item \textbf{Involutions:} Permutations such that $p^2 = \text{identity}$. Let $a_n$ be the number of involutions:
+  \[
+  a_0 = a_1 = 1, \quad a_n = a_{n - 1} + (n - 1) a_{n - 2}, \quad \text{for } n > 1
+  \]
+  
+  \item Let $T(n, k)$ be the number of permutations of size $n$ for which all cycles have length $\leq k$:
+  \[
+  T(n, k) = n \cdot T(n - 1, k) - F(n - 1, k) \cdot T(n - k, k)
+  \]
+  where
+  \[
+  F(n, k) = n(n - 1)\dots(n - k + 1)
+  \]
+\end{itemize}
+
+\end{document}

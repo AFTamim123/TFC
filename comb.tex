@@ -1,0 +1,30 @@
+\raggedright \textbf{Combinatorics Identities}\\[0.5em]
+\noindent\rule{\linewidth}{0.4pt}
+
+\begin{align*}
+1. \quad & \sum_{0 \leq k \leq n} \binom{n - k}{k} = F_{n+1} \quad \text{(Fibonacci)} \\
+2. \quad & \binom{n}{k} = \binom{n}{n - k} \\
+3. \quad & \binom{n}{k} + \binom{n}{k+1} = \binom{n+1}{k+1} \\
+4. \quad & k \cdot \binom{n}{k} = n \cdot \binom{n - 1}{k - 1} \\
+5. \quad & \binom{n}{k} = \frac{n}{k} \cdot \binom{n - 1}{k - 1} \\
+6. \quad & \sum_{i = 0}^{n} \binom{n}{i} = 2^n \\
+7. \quad & \sum_{i \geq 0} \binom{n}{2i} = 2^{n-1} \\
+8. \quad & \sum_{i \geq 0} \binom{n}{2i+1} = 2^{n-1} \\
+9. \quad & \sum_{i = 0}^{k} (-1)^i \binom{n}{i} = (-1)^k \binom{n - 1}{k} \\
+10. \quad & \sum_{i = 0}^{k} \binom{n + i}{i} = \sum_{i = 0}^{k} \binom{n + i}{n} = \binom{n + k + 1}{k} \\
+11. \quad & 1 \cdot \binom{n}{1} + 2 \cdot \binom{n}{2} + \cdots + n \cdot \binom{n}{n} = n \cdot 2^{n - 1} \\
+12. \quad & 1^2 \binom{n}{1} + 2^2 \binom{n}{2} + \cdots + n^2 \binom{n}{n} = (n + n^2) \cdot 2^{n - 2} \\
+13. \quad & \sum_{k = 0}^{r} \binom{m}{k} \binom{n}{r - k} = \binom{m + n}{r} \quad \text{(Vandermonde's Identity)} \\
+14. \quad & \sum_{i = r}^{n} \binom{i}{r} = \binom{n + 1}{r + 1} \quad \text{(Hockey-Stick Identity)} \\
+15. \quad & \sum_{i = 0}^{k} \binom{k}{i}^2 = \binom{2k}{k} \\
+16. \quad & \sum_{k = 0}^{n} \binom{n}{k} \binom{n}{n - k} = \binom{2n}{n} \\
+17. \quad & \sum_{k = q}^{n} \binom{n}{k} \binom{k}{q} = 2^{n - q} \binom{n}{q} \\
+18. \quad & \sum_{i = 0}^{n} k^i \binom{n}{i} = (k + 1)^n \\
+19. \quad & \sum_{i = 0}^{2n} \binom{2n}{i} = 2^{2n-1} + \frac{1}{2} \binom{2n}{n} \\
+20. \quad & \sum_{i = 1}^{n} \binom{n}{i} \binom{n - 1}{i - 1} = \binom{2n - 1}{n - 1} \\
+21. \quad & \sum_{i = 0}^{2n} \binom{2n}{i}^2 = \frac{1}{2} \left( \binom{4n}{2n} + \binom{2n}{n}^2 \right) \\
+22. \quad & \text{Highest power of 2 that divides } \binom{2n}{n}: \\
+         & \text{Let } x = \text{number of 1's in binary of } n. \\
+         & \text{Then there are } 2^x \text{ odd terms.} \\
+         & \text{The n-th term in this sequence gives the power of 2 dividing } \binom{2n}{n}.
+\end{align*}

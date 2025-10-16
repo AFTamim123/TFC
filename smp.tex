@@ -1,0 +1,56 @@
+\raggedright \textbf{Some Properties / Techniques of Number Theory}\\[0.5em]
+\noindent\rule{\linewidth}{0.4pt}
+
+\section*{\textcolor{red}{1. Coprime Counts from 1 to \( N \times M \) where \( \gcd(N, M) = 1 \)}}
+
+\begin{itemize}
+  \item Numbers coprime with \( N \) but not with \( M \):\\
+  \[ \text{Ans}_1 = (\phi(N) \times M) - \phi(N \times M) \]
+
+  \item Numbers coprime with \( M \) but not with \( N \):\\
+  \[ \text{Ans}_2 = (\phi(M) \times N) - \phi(N \times M) \]
+
+  \item Numbers coprime with both \( N \) and \( M \):\\
+  \[ \text{Ans}_3 = \phi(N \times M) \]
+\end{itemize}
+
+\vspace{1em}
+
+\section*{\textcolor{red}{2. Sum of Divisors from 1 to \( 2 \times 10^9 \)}}
+
+\[
+\text{Ans} = \sum_{i=1}^{n} \text{sod}(i)
+\]
+
+\noindent\textbf{Code:}
+
+\begin{lstlisting}[language=C++, caption={Efficient sum of divisors from 1 to \( n \)}]
+long long sum_all_divisors(long long num) {
+    long long sum = 0;
+    for (long long i = 1; i <= sqrt(num); i++) {
+        long long t1 = i * (num / i - i + 1);
+        long long t2 = (((num / i) * (num / i + 1)) / 2)
+                     - ((i * (i + 1)) / 2);
+        sum += t1 + t2;
+    }
+    return sum;
+}
+\end{lstlisting}
+
+\vspace{1em}
+
+\section*{\textcolor{red}{3. Coprime Symmetry Property}}
+
+\[
+\text{If } \gcd(x, n) = 1 \text{ then } \gcd(n - x, n) = 1
+\]
+
+\vspace{1em}
+
+\section*{\textcolor{red}{4. Base Conversion Using Logarithms}}
+
+\[
+\log_k(\text{number}) = \frac{\log_{10}(\text{number})}{\log_{10}(k)}
+\]
+
+This identity is useful for converting a number from decimal to base \( k \).
